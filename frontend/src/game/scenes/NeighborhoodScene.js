@@ -16,7 +16,7 @@ const DESTINATIONS = [
     label: 'Study Break',
     x: 600,
     y: 420,
-    color: '#9B6B45',
+    color: '#a9774e',
     accentColor: '#D4A574',
     icon: '🏠',
     description: 'A place to focus',
@@ -27,9 +27,9 @@ const DESTINATIONS = [
     x: 950,
     y: 450,
     color: '#8B5A8C',
-    accentColor: '#B98AC7',
+    accentColor: '#a97eb6',
     icon: '🌙',
-    description: 'A relaxing escape',
+    description: 'A relaxing Escape',
   },
 ];
 
